@@ -1,6 +1,5 @@
-# Find Min, Max and Gap
+# Guess the Number Game
 
-A simple C program that:
-- Reads N integers (1 ≤ N ≤ 100)
-- Finds the maximum and minimum values
-- Outputs their difference 
+这是一个用 C++ 编写的简单猜数字小游戏。  
+程序会随机生成一个 1 到 1000 之间的整数，你可以不断猜测，直到猜中为止。
+
